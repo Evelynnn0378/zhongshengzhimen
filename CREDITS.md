@@ -1,0 +1,15 @@
+# Credits
+
+- Opening and race-selection videos, logo, and creature artwork: supplied by the user.
+- ZCOOL KuaiLe (站酷快乐体): Google Fonts / ZCOOL, SIL Open Font License 1.1.
+  - Font: https://github.com/google/fonts/tree/main/ofl/zcoolkuaile
+  - License: `public/assets/fonts/OFL.txt`
+- Species-selection mammal cards and category icons: extracted from the user-supplied video.
+- Bird, fish, reptile, and frog illustrations: Microsoft Fluent Emoji, MIT License; recolored to the project palette.
+  - Source: https://github.com/microsoft/fluentui-emoji
+  - License: `public/assets/species/FLUENT-LICENSE.txt`
+- Toad and salamander illustrations: SVG Repo, CC0; recolored to the project palette.
+  - https://www.svgrepo.com/show/252898/toad.svg
+  - https://www.svgrepo.com/show/252886/salamander.svg
+- Axolotl head illustration: The People's Internet, CC0; recolored to the project palette.
+  - https://commons.wikimedia.org/wiki/File:Axolotl.svg
