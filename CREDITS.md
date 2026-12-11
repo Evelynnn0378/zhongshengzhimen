@@ -15,3 +15,7 @@
   - https://commons.wikimedia.org/wiki/File:Axolotl.svg
 - The desert terrain, architecture, navigation survey, animal animations, posters, and fieldwork come from the supplied `沙漠场景_编辑与游戏接入.zip`.
   - The original GLB is transported in a lossless gzip. The desert viewer includes Three.js, fflate, and three-mesh-bvh. License notices are in `desert/THIRD-PARTY-LICENSES.txt`.
+
+## 游戏菜单图标
+
+九枚图标按原始像素裁自项目提供的界面参考图 `8597aae9cbb696fc3e1be83269c3f5c5.png`。
