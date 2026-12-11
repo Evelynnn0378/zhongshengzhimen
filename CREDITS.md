@@ -13,3 +13,5 @@
   - https://www.svgrepo.com/show/252886/salamander.svg
 - Axolotl head illustration: The People's Internet, CC0; recolored to the project palette.
   - https://commons.wikimedia.org/wiki/File:Axolotl.svg
+- Desert terrain, architecture, navigation survey, animal animations, posters, and fieldwork: supplied in `沙漠场景_编辑与游戏接入.zip`.
+  - The original GLB is transported in a lossless gzip. The desert viewer includes Three.js, fflate, and three-mesh-bvh. License notices are in `desert/THIRD-PARTY-LICENSES.txt`.
